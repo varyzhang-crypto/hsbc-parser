@@ -1,0 +1,4 @@
+pdfplumber
+pdfminer.six
+pandas
+xlsxwriter
